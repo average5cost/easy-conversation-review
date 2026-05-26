@@ -1,0 +1,23 @@
+# 编译产物
+*.exe
+*.exe~
+build/
+conversations
+label_tool_*
+
+# 标签数据（本地打标记录，不提交）
+labels.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Go
+go.sum
